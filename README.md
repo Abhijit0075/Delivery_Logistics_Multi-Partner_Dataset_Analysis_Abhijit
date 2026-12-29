@@ -57,7 +57,7 @@ Open `notebooks/Delivery_Analysis.html` in a browser for a rendered copy with al
 🧱 Repository Structure
 Delivery_Logistics_Multi-Partner_Dataset_Analysis_Abhijit/
 │
-├── 📗 Delivery.ipynb     # Main Jupyter notebook with data cleaning, analysis, and visualizations
+├── 📗 Delivery_Analysis.ipynb     # Main Jupyter notebook with data cleaning, analysis, and visualizations
 ├── 📄 Delivery_Logistics.csv     # Original dataset used for analysis
 ├── 📘 Delivery_Logistics_Analysis.pdf # Exported summary report or presentation of results
 └── 📜 README.md                   # This documentation file
