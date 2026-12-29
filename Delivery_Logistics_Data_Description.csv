@@ -1,0 +1,16 @@
+﻿Column,Data Description
+delivery_id,Unique ID for each delivery.
+delivery_partner,Logistics company handling the shipment.
+package_type,Category of the package being transported.
+vehicle_type,"Vehicle used for delivery (Bike, Van, Truck, EV, etc.)."
+delivery_mode,"Delivery speed (Standard, Express, Same Day, Two Day)."
+region,"Delivery region (North, South, East, West, Central)."
+weather_condition,"Weather during delivery (Clear, Rainy, Foggy, Stormy, Hot, Cold)."
+distance_km,Distance covered for the delivery.
+package_weight_kg,Weight of the package.
+delivery_time_hours,Actual time taken for delivery.
+expected_time_hours,Estimated delivery time based on mode.
+delayed,Whether the delivery was delayed (Yes/No).
+delivery_status,"Final outcome (Delivered, Delayed, Failed)."
+delivery_rating,Customer rating (1–5).
+delivery_cost,Calculated cost of delivery.
