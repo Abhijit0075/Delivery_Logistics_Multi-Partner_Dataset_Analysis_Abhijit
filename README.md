@@ -10,7 +10,7 @@
 This notebook performs a complete exploratory data analysis of a last-mile delivery dataset from India. The analysis covers:
 
 - **Data quality audit & cleaning** — handles corrupted IDs, epoch-encoded timestamps, zero-time rows
-- **Univariate, bivariate, multivariate analysis** — 6+5+2 questions with charts
+- **Univariate, bivariate, multivariate analysis** — with charts
 - **Delivery mode & SLA analysis** — exposes the core finding: actual delivery time (~6.2 h) is constant across all modes while expected time varies by SLA
 - **Statistical tests** — chi-square, ANOVA, Kruskal-Wallis, Spearman with effect sizes
 - **Predictive modeling** — Logistic Regression + Random Forest predicting late/failed using only pre-delivery features
