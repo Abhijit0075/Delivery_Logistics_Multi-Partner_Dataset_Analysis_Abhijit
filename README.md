@@ -47,11 +47,7 @@ with open('notebooks/Delivery_Analysis_executed.ipynb', 'w') as f:
 "
 ```
 
-**Important:** Run from the **project root** (`delivery-logistics-analysis/`) so relative paths (`data/raw/...`, `data/processed/...`) resolve correctly.
-
-### View the HTML export
-Open `notebooks/Delivery_Analysis.html` in a browser for a rendered copy with all charts and outputs.
-
+**Important:** Run from the **project root** (`delivery-logistics-analysis/`)
 ---
 
 🧱 Repository Structure
@@ -97,19 +93,6 @@ Delivery_Logistics_Multi-Partner_Dataset_Analysis_Abhijit/
 | Cost–distance correlation | r = 0.991 |
 | Model ROC-AUC (LogReg / RF) | 0.962 / 0.966 |
 | Model F1 (LogReg / RF) | 0.807 / 0.802 |
-
----
-## Known Weaknesses (Checklist)
-
-See [WEAKNESSES_CHECKLIST.md](WEAKNESSES_CHECKLIST.md) for a detailed audit of remaining issues.
-
-**Top concerns:**
-1. Raw data (`data/raw/Delivery_Logistics.csv`) is likely synthetic — perfect cost–distance linearity, constant actual time, balanced partner volumes
-2. No real timestamps — epoch encoding only, no dispatch/checkpoint events
-3. `delivery_mode` leakage in spirit — model learns SLA labels, not operations
-4. No temporal split — random 80/20 ignores time ordering
-5. 255 zero-time rows excluded from speed calculations
-6. Section 11 uses `n_jobs=-1` deprecated in sklearn 1.8+
 
 ---
 © 2026 Abhijit Ghosh.
